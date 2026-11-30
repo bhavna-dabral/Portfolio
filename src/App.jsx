@@ -47,20 +47,22 @@ export default function App() {
   ];
 
   const projects = [
-    {
-      title: "Expense Tracker",
-      desc: "Track income and expenses with interactive dashboard, charts, and categories.",
-      img: exp1,
-      live: "#",
-      code: "https://github.com/bhavna-dabral/Expence-tracker",
-    },
-    {
+
+     {
       title: "Forever",
       desc: "Full-stack MERN e-commerce platform supporting both user and admin workflows.",
       img: exp2,
       live: "https://forever-frontend-lyart.vercel.app/",
       code: "https://github.com/bhavna-dabral/forever-full-stack",
     },
+    {
+      title: "Expense Tracker",
+      desc: "Track income and expenses with interactive dashboard, charts, and categories.",
+      img: exp1,
+      
+      code: "https://github.com/bhavna-dabral/Expence-tracker",
+    },
+   
     {
       title: "Personal Voice Assistant",
       desc: "Python-based voice assistant performing tasks like opening apps, web search, playing music.",
