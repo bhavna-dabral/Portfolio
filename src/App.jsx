@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import {
-  Github,
-  Linkedin,
+  GitBranch,
+  Share2,
   Code2,
   ExternalLink,
   Mail,
@@ -16,7 +16,7 @@ import {
   FolderGit2,
   User,
   Send
-} from "lucide-react";
+} from "lucide-react"; 
 import profilePic from "./profile.png";
 import interviewImg from "./InterviewIQ.jpg";
 import exp1 from "./expense-tracker.png";
