@@ -5,6 +5,7 @@ import {
   Code2,
   ExternalLink,
   Mail,
+  Smartphone,
   MapPin,
   Menu,
   X,
@@ -16,8 +17,8 @@ import {
   FolderGit2,
   User,
   Send
-} from "lucide-react"; 
-import profilePic from "./profile.png";
+} from "lucide-react";
+import profilePic from "./profile.jpeg";
 import interviewImg from "./InterviewIQ.jpg";
 import exp1 from "./expense-tracker.png";
 import exp2 from "./image.png";
@@ -105,8 +106,8 @@ export default function App() {
       desc: "AI-powered mock interview platform that conducts role-specific technical interviews, evaluates answers in real time, and generates actionable feedback reports.",
       tags: ["React", "Node.js", "AI / LLM", "Full-Stack"],
       img: interviewImg,
-      live: "https://ai-interview-client-gx0c.onrender.com/", // Replace with your deployed InterviewIQ.AI URL
-      code: "https://github.com/bhavna-dabral/AI-interview"
+      live: "https://ai-interview-client-gx0c.onrender.com/",
+      code: "https://github.com/bhavna-dabral/AI-interview",
     },
     {
       title: "Forever",
@@ -204,7 +205,7 @@ export default function App() {
               rel="noopener noreferrer"
               className="btn"
             >
-              <Github size={18} /> GitHub
+              <GitBranch size={18} /> GitHub
             </a>
             <a
               href="https://linkedin.com/"
@@ -212,7 +213,7 @@ export default function App() {
               rel="noopener noreferrer"
               className="btn outline"
             >
-              <Linkedin size={18} /> LinkedIn
+              <Share2 size={18} /> LinkedIn
             </a>
             <a
               href="https://leetcode.com/"
@@ -369,7 +370,7 @@ export default function App() {
                     rel="noopener noreferrer"
                     className="btn outline"
                   >
-                    <Github size={16} /> Source Code
+                    <GitBranch size={16} /> Source Code
                   </a>
                 </div>
               </div>
@@ -401,8 +402,10 @@ export default function App() {
         <div className="contact-grid">
           <a href="mailto:bhavnadabral00@gmail.com" className="contact-card">
             <Mail size={22} className="accent-icon" />
-            <Mobile size={22} className="accent-icon" />
             <span>bhavnadabral00@gmail.com</span>
+          </a>
+          <a href="tel:+919548207683" className="contact-card">
+            <Smartphone size={22} className="accent-icon" />
             <span>9548207683</span>
           </a>
           <div className="contact-card">
