@@ -17,7 +17,7 @@ import {
   User,
   Send
 } from "lucide-react";
-import profilePic from "./profile1.jpeg";
+import profilePic from "./profile.jpeg";
 import exp1 from "./expense-tracker.png";
 import exp2 from "./image.png";
 import exp3 from "./image1.png";
