@@ -17,11 +17,11 @@ import {
   User,
   Send
 } from "lucide-react";
-import profilePic from "./profile.jpeg";
+import profilePic from "./profile.png";
+import interviewImg from "./InterviewIQ.jpg";
 import exp1 from "./expense-tracker.png";
 import exp2 from "./image.png";
 import exp3 from "./image1.png";
-import "./index.css";
 
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -104,9 +104,9 @@ export default function App() {
       featured: true,
       desc: "AI-powered mock interview platform that conducts role-specific technical interviews, evaluates answers in real time, and generates actionable feedback reports.",
       tags: ["React", "Node.js", "AI / LLM", "Full-Stack"],
-      // Add your InterviewIQ screenshot import here when ready, e.g., img: interviewImg,
-      live: "https://github.com/bhavna-dabral/", // Replace with your deployed InterviewIQ.AI URL
-      code: "https://github.com/bhavna-dabral/", // Replace with your InterviewIQ.AI repo URL
+      img: interviewImg,
+      live: "https://ai-interview-client-gx0c.onrender.com/", // Replace with your deployed InterviewIQ.AI URL
+      code: "https://github.com/bhavna-dabral/AI-interview"
     },
     {
       title: "Forever",
@@ -401,7 +401,9 @@ export default function App() {
         <div className="contact-grid">
           <a href="mailto:bhavnadabral00@gmail.com" className="contact-card">
             <Mail size={22} className="accent-icon" />
+            <Mobile size={22} className="accent-icon" />
             <span>bhavnadabral00@gmail.com</span>
+            <span>9548207683</span>
           </a>
           <div className="contact-card">
             <MapPin size={22} className="accent-icon" />
